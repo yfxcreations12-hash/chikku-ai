@@ -1,0 +1,10 @@
+{
+  "name": "Remix CHIKKU AI",
+  "description": "Your personal Hindi, Hinglish, and English AI assistant for voice chat, live web research, video editing direction, image creation, and consent-first memory.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
