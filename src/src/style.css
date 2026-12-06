@@ -1,0 +1,75 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080808;
+  color: #f5e6c8;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(145deg, #080808, #19130c);
+}
+
+.header {
+  text-align: center;
+  padding: 25px 10px;
+}
+
+.header h1 {
+  color: #d4af75;
+  font-size: 32px;
+  letter-spacing: 3px;
+}
+
+.header p {
+  color: #aaa;
+}
+
+.chat {
+  max-width: 700px;
+  margin: 30px auto;
+}
+
+.message {
+  background: #201b13;
+  border: 1px solid #6f5734;
+  border-radius: 14px;
+  padding: 14px;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+
+.input-area {
+  position: fixed;
+  bottom: 15px;
+  left: 15px;
+  right: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #d4af75;
+  background: #171717;
+  color: white;
+  font-size: 16px;
+}
+
+button {
+  background: #d4af75;
+  color: #080808;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-weight: bold;
+}
