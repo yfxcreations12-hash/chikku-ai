@@ -14,7 +14,7 @@ function App() {
       justifyContent: "center",
       fontFamily: "Arial"
     }}>
-      <h1>CHIKKU AI</h1>
+      <h1>CHIKKU AIv1</h1>
       <p>Your Personal AI Assistant</p>
       <p>नमस्ते! मैं Chikku हूँ। आपकी क्या मदद करूँ?</p>
     </div>
